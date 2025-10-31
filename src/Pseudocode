@@ -1,0 +1,9 @@
+FOR each user in userList
+    IF user.isActive == false THEN
+        SKIP
+    ELSE
+        IF user.isLoggedIn AND user.role == "admin" AND user.subscriptionType == "premium" THEN
+            SEND notification
+        ELSE
+            SKIP
+END FOR
